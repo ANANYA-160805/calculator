@@ -1,2 +1,2 @@
 # calculator
-simple calculator using javascript
+simple calculator using html css and  javascript
